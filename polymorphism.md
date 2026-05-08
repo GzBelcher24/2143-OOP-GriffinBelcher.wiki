@@ -1,1 +1,1 @@
-w
+polymorphism is a core principle of OOP. It refers to the process of allowing one method to be used in multiple ways using overloading.overloaded methods have the same name, and different parameters, and can do different things.
