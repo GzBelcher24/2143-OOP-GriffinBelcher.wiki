@@ -1,1 +1,1 @@
-w
+encapsulation is a core principle of OOP. it refers to the process of encapsulation data in classes and datatypes. It is important for creating complex programs and systems. Bad encapsulation can lead to security problems, and data leaks.
