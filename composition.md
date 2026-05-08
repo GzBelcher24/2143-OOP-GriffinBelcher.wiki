@@ -1,1 +1,1 @@
-w
+composition is a way to combine classes. composition represents a "has a" relationship. ex: a car HAS AN engine. To compose a class, create an instance of another class in the class. This avoids the diamond problem.
