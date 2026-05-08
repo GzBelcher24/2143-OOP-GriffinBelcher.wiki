@@ -1,1 +1,1 @@
-w
+Inheritance is one of the core principles of OOP. Inheritance is the process of combining classes using an "is A" relationship.
