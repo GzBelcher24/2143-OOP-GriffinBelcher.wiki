@@ -1,1 +1,1 @@
-w
+classes are the basis for OOP. they serve as data types that can be instantiated as objects. This allows objects to be used as variables. classes are created using the "class" keyword. classes contain constructors, destructors, data members and methods.
