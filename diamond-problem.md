@@ -1,1 +1,3 @@
-w
+The diamond problem is an issue with inheratance. It refers to what happens when a class inherits from more than one other class with the same data members. The child class will have no way to determine what data member to use, so the program will not function
+<img width="660" height="465" alt="image" src="https://github.com/user-attachments/assets/1bc5b686-c459-4433-9532-1f724fd21534" />
+source: geeks for geeks
