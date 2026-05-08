@@ -1,1 +1,1 @@
-w
+data members are variables that are part of a class. These can be any data type, including other classes or structs. 
