@@ -1,1 +1,1 @@
-w
+Friend is a keyword in c++. It allows a class to access "private parts" of another class. This is good because it allows classes to work together without fully inheriting.
